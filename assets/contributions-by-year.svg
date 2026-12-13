@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img" aria-labelledby="t d">
+  <title id="t">GitHub contributions per year, 2023 to 2026</title>
+  <desc id="d">Bar chart. 2023: 399. 2024: 3,314. 2025: 2,731. 2026 to 13 December: 2,520. Totals include private organisation contributions. Snapshot of the GitHub contribution calendar taken 13 December 2026; this is not GitHub's live contribution graph.</desc>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+    .title{font-size:22px;font-weight:600;fill:#1f2328}
+    .sub{font-size:16px;fill:#59636e}
+    .lab{font-size:18px;fill:#59636e}
+    .val{font-size:20px;font-weight:600;fill:#1f2328}
+    .bar{fill:#257de0}
+    .base{stroke:#d1d9e0;stroke-width:1}
+    @media (prefers-color-scheme: dark){
+      .title,.val{fill:#f0f6fc}
+      .sub,.lab{fill:#9198a1}
+      .bar{fill:#338ced}
+      .base{stroke:#3d444d}
+    }
+  </style>
+  <text class="title" x="0" y="24">Contributions per year</text>
+  <text class="sub" x="0" y="48">Includes private organisation work</text>
+  <text class="sub" x="0" y="70">GitHub calendar snapshot, 13 Dec 2026 · not the live graph</text>
+  <!-- plot: baseline y=280, 160px = 3,314 -->
+  <line class="base" x1="0" y1="280.5" x2="640" y2="280.5"/>
+  <path class="bar" d="M32 280 V264.7 a4 4 0 0 1 4 -4 H124 a4 4 0 0 1 4 4 V280 Z"/>
+  <path class="bar" d="M192 280 V124 a4 4 0 0 1 4 -4 H284 a4 4 0 0 1 4 4 V280 Z"/>
+  <path class="bar" d="M352 280 V152.2 a4 4 0 0 1 4 -4 H444 a4 4 0 0 1 4 4 V280 Z"/>
+  <path class="bar" d="M512 280 V162.3 a4 4 0 0 1 4 -4 H604 a4 4 0 0 1 4 4 V280 Z"/>
+  <text class="val" x="80" y="252" text-anchor="middle">399</text>
+  <text class="val" x="240" y="112" text-anchor="middle">3,314</text>
+  <text class="val" x="400" y="140" text-anchor="middle">2,731</text>
+  <text class="val" x="560" y="150" text-anchor="middle">2,520</text>
+  <text class="lab" x="80" y="306" text-anchor="middle">2023</text>
+  <text class="lab" x="240" y="306" text-anchor="middle">2024</text>
+  <text class="lab" x="400" y="306" text-anchor="middle">2025</text>
+  <text class="lab" x="560" y="306" text-anchor="middle">2026</text>
+  <text class="sub" x="560" y="328" text-anchor="middle">to 13 Dec</text>
+</svg>
