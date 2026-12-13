@@ -18,7 +18,7 @@ I build the backend of a multi-tenant data platform that stores tenant data acro
 
 ### 💼 Experience
 
-**Gaian Solutions → Mobius Networks** · Hyderabad · *Jun 2023 – present*
+**Gaian Solutions → Mobius Networks** · Hyderabad · *Jun 2023 – present*<br>
 Member of Technical Staff III (2025–) · MTS I (2024–25) · Associate MTS I (2023–24)
 
 Backend engineer on a multi-tenant data platform where tenants define data models, ingest records and files, and run rule-based segments, saved analytical queries and knowledge graphs across several database engines.
